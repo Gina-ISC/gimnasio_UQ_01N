@@ -193,7 +193,7 @@ public class AdministradorController {
     @FXML
     private void onReporteUsuariosActivos() {
         String contenido = administrador.generarReporteUsuariosActivos();
-        txtOut.setText(contenido);   // mostrar en pantalla
+        txtOut.setText(contenido);
         guardarComoTxt(contenido, "reporte_usuarios_activos");
     }
 

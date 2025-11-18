@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.controller.RecepcionistaController">
+
+    <top>
+        <HBox spacing="10">
+            <children>
+                <Button text="← Volver" onAction="#onBack"/>
+                <Label text="Panel Recepcionista"
+                       style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+            </children>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="10">
+            <children>
+
+                <Label text="Registrar usuario" style="-fx-font-weight: bold;"/>
+
+                <GridPane hgap="8" vgap="8">
+                    <children>
+
+                        <Label text="ID" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtId" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                        <Label text="Nombre" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtNombre" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                        <Label text="Apellidos" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtApellidos" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                        <Label text="Teléfono" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtTelefono" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                        <Label text="Correo" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtCorreo" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+                        <Label text="Edad" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtEdad" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+                        <Label text="Tipo usuario" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+                        <ComboBox fx:id="cmbTipoUsuario" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+                    </children>
+                </GridPane>
+
+                <HBox spacing="10">
+                    <children>
+                        <Button text="Registrar usuario" onAction="#onRegistrarUsuario"/>
+                        <Button text="Listar usuarios" onAction="#onListarUsuarios"/>
+                    </children>
+                </HBox>
+
+                <Label text="Asignar membresía" style="-fx-font-weight: bold;"/>
+
+                <GridPane hgap="8" vgap="8">
+                    <children>
+                        <Label text="ID usuario" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtIdUsuarioMembresia" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                        <Label text="Costo base" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtCosto" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                        <Label text="Tipo membresía" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                        <ComboBox fx:id="cmbTipoMembresia" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                        <Label text="Categoría" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                        <ComboBox fx:id="cmbCategoriaMembresia" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                        <Label text="Fecha inicio" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtFechaInicio" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+                        <Label text="Fecha vencimiento" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtFechaVencimiento" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+                    </children>
+                </GridPane>
+
+                <HBox spacing="10">
+                    <children>
+                        <Button text="Asignar membresía" onAction="#onAsignarMembresia"/>
+                    </children>
+                </HBox>
+
+                <Label text="Reservar clase (opcional)" style="-fx-font-weight: bold;"/>
+
+                <GridPane hgap="8" vgap="8">
+                    <children>
+                        <Label text="ID usuario" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtIdUsuarioClase" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                        <Label text="ID clase" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtIdClase" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+                    </children>
+                </GridPane>
+
+                <HBox spacing="10">
+                    <children>
+                        <Button text="Reservar clase" onAction="#onReservarClase"/>
+                    </children>
+                </HBox>
+
+                <HBox spacing="10">
+                    <children>
+                        <Button text="Reporte usuarios activos" onAction="#onReporteUsuariosActivos"/>
+                        <Button text="Reporte clases" onAction="#onReporteClases"/>
+                        <Button text="Reporte membresías" onAction="#onReporteMembresias"/>
+                    </children>
+                </HBox>
+
+                <Label text="Salida" style="-fx-font-weight: bold;"/>
+                <TextArea fx:id="txtOut" prefRowCount="10" wrapText="true"/>
+
+            </children>
+        </VBox>
+    </center>
+
+</BorderPane>

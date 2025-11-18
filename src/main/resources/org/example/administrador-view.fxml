@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.controller.AdministradorController">
+
+    <top>
+        <HBox spacing="10">
+            <children>
+                <Button text="← Volver" onAction="#onBack"/>
+                <Label text="Panel Administrador - Entrenadores"
+                       style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+            </children>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="10">
+            <children>
+
+                <Label text="Registrar entrenador" style="-fx-font-weight: bold;"/>
+
+                <GridPane hgap="8" vgap="8">
+                    <children>
+
+                        <Label text="ID" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtId" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                        <Label text="Nombre" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtNombre" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                        <Label text="Apellidos" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtApellidos" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                        <Label text="Teléfono" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtTelefono" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                        <Label text="Correo" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtCorreo" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+                        <Label text="Especialidad" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtEspecialidad" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+                    </children>
+                </GridPane>
+
+                <HBox spacing="10">
+                    <children>
+                        <Button text="Registrar entrenador" onAction="#onRegistrarEntrenador"/>
+                        <Button text="Listar entrenadores" onAction="#onListarEntrenadores"/>
+                        <Button text="Eliminar entrenador" onAction="#onEliminarEntrenador"/>
+
+                    </children>
+                </HBox>
+
+                <!-- ==== NUEVA SECCIÓN: CLASES ==== -->
+                <Label text="Crear clase" style="-fx-font-weight: bold;"/>
+
+                <GridPane hgap="8" vgap="8">
+                    <children>
+                        <Label text="ID Clase" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtIdClase" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                        <Label text="Hora inicio" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtHoraInicio" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                        <Label text="Hora fin" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtHoraFin" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                        <Label text="Cupo" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtCupo" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                        <Label text="ID Entrenador" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                        <TextField fx:id="txtIdEntrenadorClase" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+                    </children>
+                </GridPane>
+
+                <HBox spacing="10">
+                    <children>
+                        <Button text="Crear clase" onAction="#onCrearClase"/>
+                        <Button text="Listar clases" onAction="#onListarClases"/>
+                    </children>
+                </HBox>
+
+                <HBox spacing="10">
+                    <children>
+                        <Button text="Reporte usuarios activos" onAction="#onReporteUsuariosActivos"/>
+                        <Button text="Reporte clases" onAction="#onReporteClases"/>
+                        <Button text="Reporte membresías" onAction="#onReporteMembresias"/>
+                    </children>
+                </HBox>
+
+                <Label text="Salida" style="-fx-font-weight: bold;"/>
+                <TextArea fx:id="txtOut" prefRowCount="10" wrapText="true"/>
+
+            </children>
+        </VBox>
+    </center>
+
+
+</BorderPane>
